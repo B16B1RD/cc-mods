@@ -1,0 +1,1 @@
+{ "name": "peek", "version": "0.1.0", "description": "会話に出てきたファイルパスを拾い、選んだファイルの中身を横のパネルに表示する", "types": "./types/index.d.ts" }

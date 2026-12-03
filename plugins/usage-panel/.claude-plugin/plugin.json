@@ -1,0 +1,1 @@
+{ "name": "usage-panel", "version": "0.1.0", "description": "Context breakdown, rate limits and cost in a pane, with threshold toasts", "types": "./types/index.d.ts" }

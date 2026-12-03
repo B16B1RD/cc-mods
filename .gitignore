@@ -1,0 +1,6 @@
+# エンジンが Mod を読み込むときに書く型定義
+.claude-plugin/types/
+.DS_Store
+*.log
+*~
+*.swp

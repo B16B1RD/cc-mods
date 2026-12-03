@@ -1,0 +1,19 @@
+{
+  "name": "cc-mods",
+  "owner": {
+    "name": "B16B1RD"
+  },
+  "description": "Claude Code の Mod（hooks モジュールのプラグイン）集",
+  "plugins": [
+    {
+      "name": "peek",
+      "source": "./plugins/peek",
+      "description": "会話に出てきたファイルパスを拾い、選んだファイルの中身を横のパネルに表示する"
+    },
+    {
+      "name": "usage-panel",
+      "source": "./plugins/usage-panel",
+      "description": "Context breakdown, rate limits and cost in a pane, with threshold toasts"
+    }
+  ]
+}
